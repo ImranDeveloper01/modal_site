@@ -3,33 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aurora Atlas — О проекте</title>
+  <title>О проекте — Aurora Atlas</title>
   <link rel="stylesheet" href="modal.css">
   <script src="modal.js" defer></script>
 </head>
 <body>
 
   <header>
-    <h2>🪐 Aurora Atlas</h2>
+    <a class="logo" href="index.html">🪐 Aurora Atlas</a>
 
     <nav>
       <a href="index.html">Главная</a>
       <a href="about.html">О проекте</a>
-      <button id="openModal">Путеводитель</button>
+      <button id="openModal" type="button">Путеводитель</button>
     </nav>
   </header>
 
   <main>
-    <h1>О проекте</h1>
-    <p>Aurora Atlas — сайт о планетах, спутниках и космических миссиях.</p>
+    <section class="hero">
+      <div class="planet">🌌</div>
+      <h1>О проекте</h1>
+      <p>Aurora Atlas — образовательный сайт о космосе.</p>
+    </section>
+
+    <section class="form-section">
+      <h2>Наши направления</h2>
+
+      <div class="info-card">
+        <h3>🪐 Планеты</h3>
+        <p>Изучаем планеты Солнечной системы.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>🌙 Спутники</h3>
+        <p>Открываем тайны космических спутников.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>🚀 Миссии</h3>
+        <p>Рассказываем об исследованиях космоса.</p>
+      </div>
+
+      <a class="btn" href="index.html#application">Оставить заявку</a>
+    </section>
   </main>
 
-  <dialog id="spaceModal">
-    <button id="closeModal" aria-label="Закрыть">×</button>
+  <dialog id="spaceModal" aria-labelledby="modalTitle">
+    <button id="closeModal" type="button" aria-label="Закрыть">×</button>
     <div class="modal-icon">🪐</div>
-    <h2>Путеводитель по космосу</h2>
-    <p>Добро пожаловать в Aurora Atlas! Здесь ты можешь узнать больше о космосе.</p>
+    <h2 id="modalTitle">Путеводитель по космосу</h2>
+    <p>Добро пожаловать в Aurora Atlas! Исследуй планеты, спутники и космические миссии.</p>
   </dialog>
+
+  <footer>Aurora Atlas · 2026</footer>
 
 </body>
 </html>
